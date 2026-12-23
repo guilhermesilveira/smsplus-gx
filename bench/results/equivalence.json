@@ -1,0 +1,532 @@
+{
+  "time_utc": "2026-12-23T16:08:49+00:00",
+  "base": "ebb3fe198834b655162aed6a58cba270ff3de508",
+  "benchmark": "1fad5a3653f652c02e9edcab6266ce71da98fe07",
+  "os": "26.6.2",
+  "machine": "arm64",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "patch_sha256": {
+    "video": "5d0a22c485672c353b3ba9956913ce92afe0e69a50b6e529202c7ad7555c502c",
+    "z80": "47948383ececdb09ac8d5aa15081e6255d612f8605e2de6d13c2973a8d4285db",
+    "mixer": "fccaf6380e4a453cd9feec639d38afa393186aacde9672a447b097f02a992787",
+    "fm": "55d7f932e6f8a82a5342ec85986bd7fefb0e652c93e06e85234d5cff18e400d1"
+  },
+  "results": {
+    "maxim_sn76489": {
+      "video": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        }
+      },
+      "z80": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        }
+      },
+      "mixer": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        }
+      },
+      "fm": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        }
+      },
+      "combined": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        },
+        "zexdoc": {
+          "frames": 267600,
+          "passed": 79
+        },
+        "zexall": {
+          "frames": 316800,
+          "passed": 79
+        }
+      }
+    },
+    "crabemu_sn76489": {
+      "video": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        }
+      },
+      "z80": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        }
+      },
+      "mixer": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        }
+      },
+      "fm": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        }
+      },
+      "combined": {
+        "br": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6287,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 1297,
+            "9": 3164,
+            "12": 1907,
+            "13": 11632
+          }
+        },
+        "mod": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 6942,
+          "extended_non_silent": 18000,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {
+            "8": 933,
+            "9": 2309,
+            "12": 1352,
+            "13": 13406
+          }
+        },
+        "balloon": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        },
+        "zexdoc": {
+          "frames": 267600,
+          "passed": 79
+        },
+        "zexall": {
+          "frames": 316800,
+          "passed": 79
+        }
+      }
+    }
+  },
+  "candidates": {
+    "video": "a5a6c8d22453ef2007f9a1051811e3e9f8d700b4",
+    "z80": "9ba5a672f4aabd602f9084c6738051d798028aa5",
+    "mixer": "26dafa4660aeddae77ba5cc7055701beff21cd6b",
+    "fm": "37886f5782de34d5748e2ece067889a862151769"
+  }
+}

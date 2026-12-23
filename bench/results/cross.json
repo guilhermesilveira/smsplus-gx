@@ -1,0 +1,96 @@
+{
+  "tool": "zig cc 0.14.1",
+  "kind": "Cross-compile only",
+  "builds": {
+    "x86_64-linux-gnu-base": {
+      "sha256": "c9e305584007b8bb8c8a36a50f03e4377fac3de06876e3dfae3e522185251bae",
+      "size": 628456,
+      "warnings": 0,
+      "commit": "ebb3fe198834b655162aed6a58cba270ff3de508"
+    },
+    "x86_64-linux-gnu-video": {
+      "sha256": "2b21dda40fce5ca56fe8b509e6f585a165a617a3ddf6f0e4aaffc9bbf91a5d84",
+      "size": 629848,
+      "warnings": 0,
+      "commit": "a5a6c8d22453ef2007f9a1051811e3e9f8d700b4"
+    },
+    "x86_64-linux-gnu-z80": {
+      "sha256": "7974a2a54d6dfc865368e4cb36b14d9eef18e2c62536dc13d3f2d913b22b5964",
+      "size": 628416,
+      "warnings": 0,
+      "commit": "9ba5a672f4aabd602f9084c6738051d798028aa5"
+    },
+    "x86_64-linux-gnu-mixer": {
+      "sha256": "0c08bb08d303cbe61a37dcc2894f54cb1f78c851b6b6d599af8bac5fdd7d625e",
+      "size": 630040,
+      "warnings": 0,
+      "commit": "26dafa4660aeddae77ba5cc7055701beff21cd6b"
+    },
+    "x86_64-linux-gnu-fm": {
+      "sha256": "7ace320d49d475bfb41a61da17af5985f0e46400baf959f9a82b97482f6d4725",
+      "size": 630992,
+      "warnings": 0,
+      "commit": "37886f5782de34d5748e2ece067889a862151769"
+    },
+    "x86-linux-gnu-base": {
+      "sha256": "54f3bc66581746c795efbea5bdf4ca5dcd33b1bffd16a482c28bfa52ba3273b3",
+      "size": 559708,
+      "warnings": 0,
+      "commit": "ebb3fe198834b655162aed6a58cba270ff3de508"
+    },
+    "x86-linux-gnu-video": {
+      "sha256": "59785f1981a2656b0c2af40c926d4aad01290dbf53cdf3ef1701e0b45c48512b",
+      "size": 561064,
+      "warnings": 0,
+      "commit": "a5a6c8d22453ef2007f9a1051811e3e9f8d700b4"
+    },
+    "x86-linux-gnu-z80": {
+      "sha256": "ef995f2cb14b7fa6cfc5732c6e2640ad7b1739306eedd3198d3e0ec4531b10ea",
+      "size": 559728,
+      "warnings": 0,
+      "commit": "9ba5a672f4aabd602f9084c6738051d798028aa5"
+    },
+    "x86-linux-gnu-mixer": {
+      "sha256": "67fa78178848c8f2b293bcbbcae17fa17f21dbc971e593641a4d548f4f4ac482",
+      "size": 561032,
+      "warnings": 0,
+      "commit": "26dafa4660aeddae77ba5cc7055701beff21cd6b"
+    },
+    "x86-linux-gnu-fm": {
+      "sha256": "d9678323f35f5362b8534a9fbebe954ee983e1f5df8b6e08c024befd60cbba7d",
+      "size": 561632,
+      "warnings": 0,
+      "commit": "37886f5782de34d5748e2ece067889a862151769"
+    },
+    "arm-linux-gnueabihf-base": {
+      "sha256": "c1c29e4c944f38b983552edf6b80906d284f3afdc626ee74b4c45596359a95ce",
+      "size": 1673100,
+      "warnings": 0,
+      "commit": "ebb3fe198834b655162aed6a58cba270ff3de508"
+    },
+    "arm-linux-gnueabihf-video": {
+      "sha256": "fbf4916112c28490de577b6eb120c6f018c198fe34e4699d948203518d78aad1",
+      "size": 1674356,
+      "warnings": 0,
+      "commit": "a5a6c8d22453ef2007f9a1051811e3e9f8d700b4"
+    },
+    "arm-linux-gnueabihf-z80": {
+      "sha256": "55f0da603d66043444f1ec0b5e3c91f5ad85cf0149a7f1ec1cc8a1027357f2b1",
+      "size": 1673212,
+      "warnings": 0,
+      "commit": "9ba5a672f4aabd602f9084c6738051d798028aa5"
+    },
+    "arm-linux-gnueabihf-mixer": {
+      "sha256": "5215e9c07401b3013487bc592513140bce1155988419148dd1745e42763181cd",
+      "size": 1674864,
+      "warnings": 0,
+      "commit": "26dafa4660aeddae77ba5cc7055701beff21cd6b"
+    },
+    "arm-linux-gnueabihf-fm": {
+      "sha256": "0a7bdc9254040c1c28ffaa2670db5577a97be01eed466c2b174111a50b5e1d8e",
+      "size": 1674740,
+      "warnings": 0,
+      "commit": "37886f5782de34d5748e2ece067889a862151769"
+    }
+  }
+}

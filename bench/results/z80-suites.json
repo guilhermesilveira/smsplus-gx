@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-23T16:14:34+00:00",
+  "base": "ebb3fe198834b655162aed6a58cba270ff3de508",
+  "candidate": "9ba5a672f4aabd602f9084c6738051d798028aa5",
+  "harness": "1fad5a3653f652c02e9edcab6266ce71da98fe07",
+  "source": "source/cpu_cores/z80/z80.c",
+  "os": "Darwin",
+  "version": "26.6.2",
+  "machine": "arm64",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "psg": "maxim_sn76489",
+  "reload": false,
+  "mode": "verify",
+  "inputs_sha256": {
+    "zexdoc": "684cab8d256d474fdd34fc21ef942c4767cb355cbc47588926cd49ef4375ef30",
+    "zexall": "25e205207745781a556003a800e60d9ec52330fb1cec1639dcf554a06e622e66"
+  },
+  "results": {
+    "zexdoc": {
+      "frames": 267600,
+      "passed": 79
+    },
+    "zexall": {
+      "frames": 316800,
+      "passed": 79
+    }
+  }
+}

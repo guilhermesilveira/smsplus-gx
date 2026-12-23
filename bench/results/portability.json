@@ -1,0 +1,57 @@
+{
+  "upstream": "ebb3fe198834b655162aed6a58cba270ff3de508",
+  "bench": "1fad5a3653f652c02e9edcab6266ce71da98fe07",
+  "patch_sha256": "5d0a22c485672c353b3ba9956913ce92afe0e69a50b6e529202c7ad7555c502c",
+  "psg": "maxim_sn76489",
+  "game_sha256": "25ff474107fdfb879b11a65c696a4e29c31b1a8f4ca9939ef52ac1e54429ae13",
+  "tests": {
+    "arm64": {
+      "50": {
+        "continuous_frames": 21117,
+        "state_bytes": 95389,
+        "extended_changes": 15879,
+        "extended_non_silent": 17436,
+        "cross_load_frames": 120,
+        "audio_fixtures": 32,
+        "video_fixtures": 128,
+        "z80_fixtures": 32256,
+        "extended_ram_202": {}
+      },
+      "60": {
+        "continuous_frames": 21117,
+        "state_bytes": 95389,
+        "extended_changes": 15775,
+        "extended_non_silent": 17383,
+        "cross_load_frames": 120,
+        "audio_fixtures": 32,
+        "video_fixtures": 128,
+        "z80_fixtures": 32256,
+        "extended_ram_202": {}
+      }
+    },
+    "x86_64": {
+      "50": {
+        "continuous_frames": 21117,
+        "state_bytes": 95389,
+        "extended_changes": 15879,
+        "extended_non_silent": 17436,
+        "cross_load_frames": 120,
+        "audio_fixtures": 32,
+        "video_fixtures": 128,
+        "z80_fixtures": 32256,
+        "extended_ram_202": {}
+      },
+      "60": {
+        "continuous_frames": 21117,
+        "state_bytes": 95389,
+        "extended_changes": 15775,
+        "extended_non_silent": 17383,
+        "cross_load_frames": 120,
+        "audio_fixtures": 32,
+        "video_fixtures": 128,
+        "z80_fixtures": 32256,
+        "extended_ram_202": {}
+      }
+    }
+  }
+}

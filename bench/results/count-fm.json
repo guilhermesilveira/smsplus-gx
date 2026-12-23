@@ -1,0 +1,53 @@
+{
+  "utc": "2026-12-23T16:15:58+00:00",
+  "base": "ebb3fe198834b655162aed6a58cba270ff3de508",
+  "candidate": "37886f5782de34d5748e2ece067889a862151769",
+  "harness": "1fad5a3653f652c02e9edcab6266ce71da98fe07",
+  "source": "source/sound/ym2413.c",
+  "os": "Darwin",
+  "version": "26.6.2",
+  "machine": "arm64",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "psg": "maxim_sn76489",
+  "reload": false,
+  "mode": "count",
+  "inputs_sha256": {
+    "br": "e3da6c99a309929100ffffa8a460f2ac6d174e1f2ea26b7e8c334d26e4b72f43",
+    "balloon": "25ff474107fdfb879b11a65c696a4e29c31b1a8f4ca9939ef52ac1e54429ae13"
+  },
+  "results": {
+    "br": {
+      "verification": {
+        "continuous_frames": 21117,
+        "idle_samples_extended": 0,
+        "state_bytes": 95389,
+        "extended_changes": 6287,
+        "extended_non_silent": 18000,
+        "cross_load_frames": 120,
+        "audio_fixtures": 32,
+        "video_fixtures": 128,
+        "z80_fixtures": 32256,
+        "extended_ram_202": {
+          "8": 1297,
+          "9": 3164,
+          "12": 1907,
+          "13": 11632
+        }
+      }
+    },
+    "balloon": {
+      "verification": {
+        "continuous_frames": 21117,
+        "idle_samples_extended": 0,
+        "state_bytes": 95389,
+        "extended_changes": 15775,
+        "extended_non_silent": 17383,
+        "cross_load_frames": 120,
+        "audio_fixtures": 32,
+        "video_fixtures": 128,
+        "z80_fixtures": 32256,
+        "extended_ram_202": {}
+      }
+    }
+  }
+}

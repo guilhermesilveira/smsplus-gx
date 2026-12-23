@@ -1,0 +1,193 @@
+{
+  "kernel": "Linux 5.15.49-linuxkit-pr aarch64",
+  "distribution": "Alpine 3.22.8",
+  "compiler": "gcc (Alpine 14.2.0) 14.2.0",
+  "harness": "1fad5a3653f652c02e9edcab6266ce71da98fe07",
+  "game_sha256": "25ff474107fdfb879b11a65c696a4e29c31b1a8f4ca9939ef52ac1e54429ae13",
+  "builds": {
+    "maxim_sn76489": {
+      "base": {
+        "revision": "ebb3fe198834b655162aed6a58cba270ff3de508",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "passed": true
+      },
+      "video": {
+        "revision": "a5a6c8d22453ef2007f9a1051811e3e9f8d700b4",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "continuous": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        },
+        "passed": true
+      },
+      "z80": {
+        "revision": "9ba5a672f4aabd602f9084c6738051d798028aa5",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "continuous": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "passed": true
+      },
+      "mixer": {
+        "revision": "26dafa4660aeddae77ba5cc7055701beff21cd6b",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "continuous": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "passed": true
+      },
+      "fm": {
+        "revision": "37886f5782de34d5748e2ece067889a862151769",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "continuous": {
+          "continuous_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "reload": {
+          "reload_at": 3117,
+          "verified_frames": 21117,
+          "state_bytes": 95389,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "passed": true
+      }
+    },
+    "crabemu_sn76489": {
+      "base": {
+        "revision": "ebb3fe198834b655162aed6a58cba270ff3de508",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "passed": true
+      },
+      "video": {
+        "revision": "a5a6c8d22453ef2007f9a1051811e3e9f8d700b4",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "continuous": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "vdp": {
+          "frames": 3600,
+          "passed": 55
+        },
+        "passed": true
+      },
+      "z80": {
+        "revision": "9ba5a672f4aabd602f9084c6738051d798028aa5",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "continuous": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "passed": true
+      },
+      "mixer": {
+        "revision": "26dafa4660aeddae77ba5cc7055701beff21cd6b",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "continuous": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "passed": true
+      },
+      "fm": {
+        "revision": "37886f5782de34d5748e2ece067889a862151769",
+        "libretro_exports": 25,
+        "smoke_frames": 3117,
+        "continuous": {
+          "continuous_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "reload": {
+          "reload_at": 3117,
+          "verified_frames": 21117,
+          "state_bytes": 95341,
+          "extended_changes": 15775,
+          "extended_non_silent": 17383,
+          "cross_load_frames": 120,
+          "audio_fixtures": 32,
+          "video_fixtures": 128,
+          "z80_fixtures": 32256,
+          "extended_ram_202": {}
+        },
+        "passed": true
+      }
+    }
+  }
+}
